@@ -1,0 +1,14 @@
+# Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# API Communication
+requests
+
+# CLI Tool
+typer
+
+# Server (Needed for later phases, but good to include now)
+fastapi
+uvicorn

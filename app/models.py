@@ -1,0 +1,1 @@
+# The Schema. Pydantic models for incoming webhooks and outgoing payloads.
